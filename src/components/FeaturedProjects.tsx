@@ -24,6 +24,17 @@ const projects: ProjectItem[] = [
     repoLink: "https://github.com/Shewale41/BreakEven",
   },
   {
+    src: "/flashdrop.jpg",
+    alt: " Scalable Mobile-Backend Reservation Platform",
+    title: "FlashDrop",
+    description: `"Built paginated Node.js/Express REST APIs for a cross-platform React Native client, supporting datasets of
+100,000+ records; optimized an indexed PostgreSQL lookup from 106 ms to 1.36 ms (∼78× faster) on a
+100K-row benchmark."`,
+    demoLink: "https://github.com/Shewale41/FlashDrop",
+    demoLabel: "Demo link",
+    repoLink: "https://github.com/Shewale41/FlashDrop",
+  },
+  {
     src: "/floatchat_thumbnail.png",
     alt: "Ocean Data Discovery Platform",
     title: "FloatChat",
