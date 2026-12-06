@@ -68,7 +68,7 @@ export default function Hero() {
     const headline = headlineRef.current;
     if (!headline) return;
 
-    const text = "Hello there, I'm a software dev—not a boring one though :)";
+    const text = "Hello there, I'm Gopal Shewale";
     headline.textContent = '';
     const words = text.split(' ');
 
