@@ -232,6 +232,8 @@ function BreathingProjectCard({ item, delay }: { item: ProjectItem; delay: numbe
               href={item.demoLink}
               target="_blank"
               rel="noopener noreferrer"
+              data-umami-event="Project Live Demo"
+  data-umami-event-project={item.title}
               className="inline-flex items-center gap-1.5 text-[#F4F1E8] hover:text-white transition-colors"
             >
               <svg width="14" height="14" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -243,6 +245,8 @@ function BreathingProjectCard({ item, delay }: { item: ProjectItem; delay: numbe
               href={item.repoLink}
               target="_blank"
               rel="noopener noreferrer"
+              data-umami-event="Project GitHub"
+              data-umami-event-project={item.title}
               className="inline-flex items-center gap-1.5 text-[#F4F1E8] hover:text-white transition-colors"
             >
               <svg width="14" height="14" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">

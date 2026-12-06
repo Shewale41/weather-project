@@ -109,7 +109,7 @@ export default function Hero() {
         <div className="hero-content">
           <div className="hero-content-inner">
             <h1 ref={headlineRef} className="hero-headline" id="headline"></h1>
-            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="cta-btn cta-animate" style={{ display: 'inline-flex', textDecoration: 'none' }}>
+            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="cta-btn cta-animate" data-umami-event="Resume Clicked" style={{ display: 'inline-flex', textDecoration: 'none' }}>
               <span className="cta-btn-bg"></span>
               <span className="cta-btn-text">View Resume</span>
               <span className="cta-btn-circle">

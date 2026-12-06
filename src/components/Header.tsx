@@ -34,7 +34,7 @@ export default function Header() {
         <nav>
           <a href="#featured-projects" onClick={() => setMenuOpen(false)}>Projects</a>
           {/* <a href="#content-creation" onClick={() => setMenuOpen(false)}>Content</a> */}
-          <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)}>Resume</a>
+          <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" data-umami-event="Resume Clicked"  onClick={() => setMenuOpen(false)}>Resume</a>
         </nav>
         <div className="menu-contact">
           <a href="mailto:shewalegopal4119@gmail.com" className="menu-email">shewalegopal4119@gmail.com</a>
